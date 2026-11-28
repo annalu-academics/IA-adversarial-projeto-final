@@ -6,6 +6,7 @@ from data.preprocessing import prepare_data
 from evaluation.regression_metrics import mae, rmse
 from experiments.common import load_dataset_config, output_path, read_yaml, save_json
 from experiments.model_factory import build_model
+from experiments.attack_runner import load_configs, run_attack, splits_for_model
 
 
 def main() -> None:
