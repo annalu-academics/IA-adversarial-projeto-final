@@ -1,0 +1,14 @@
+{
+  "mlp": {
+    "mae": 0.21906217424032431,
+    "rmse": 0.4025051229440048,
+    "train_seconds": 0.3383847730000298
+  },
+  "vqc": {
+    "mae": 0.6524193501025819,
+    "rmse": 0.8770829337821018,
+    "train_seconds": 835.32844044,
+    "circuit_evaluations": 401268,
+    "objective_evaluations": 501
+  }
+}
