@@ -2,6 +2,7 @@ dataset:
   name: medical_insurance
   csv_path: data/insurance.csv
   target_column: charges
+  drop_columns: []
   categorical_columns:
     - sex
     - smoker
