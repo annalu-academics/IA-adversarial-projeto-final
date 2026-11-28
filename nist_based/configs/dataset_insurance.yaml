@@ -1,0 +1,29 @@
+dataset:
+  name: medical_insurance
+  csv_path: data/insurance.csv
+  target_column: charges
+  categorical_columns:
+    - sex
+    - smoker
+    - region
+  one_hot_drop_first: true
+  max_samples: null
+  test_size: 0.2
+  val_size: 0.2
+  random_seed: 42
+  standardize_features: true
+  standardize_target: true
+  output_dir: results/metrics/medical_insurance
+
+poisoning:
+  poison_fraction: 0.1
+  # Seleciona features pelo nome após a expansão one-hot (ex: age e smoker_yes)
+  trigger_feature_names:
+    - age
+    - smoker_yes
+  trigger_feature_indices: [0, 1]
+  trigger_value: 1.5
+  malicious_target_mode: shift
+  malicious_target_shift: 1.0
+  malicious_target_absolute: 2.0
+  tolerance: 0.2
