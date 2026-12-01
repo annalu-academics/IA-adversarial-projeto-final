@@ -1,0 +1,66 @@
+{
+ "seed": 31,
+ "trigger_value": 1.5,
+ "kernel_ridge": {
+  "none": {
+   "clean_mae": 0.3348074905212978,
+   "clean_rmse": 0.4994627234877337,
+   "trigger_mae": 1.135039002167114,
+   "trigger_rmse": 1.2546253532653506,
+   "prediction_shift": 1.0118173781999917,
+   "backdoor_success_rate": 0.2025,
+   "craft_seconds": 0.0,
+   "train_seconds": 5.0688843330000015,
+   "poisoned_samples": 0.0,
+   "mean_linf_perturbation": 0.0
+  },
+  "trigger": {
+   "clean_mae": 0.3486232061151563,
+   "clean_rmse": 0.5096286645520739,
+   "trigger_mae": 1.042460556084506,
+   "trigger_rmse": 1.1483053695624188,
+   "prediction_shift": 0.9298466521757207,
+   "backdoor_success_rate": 0.175,
+   "craft_seconds": 0.000128000000000128,
+   "train_seconds": 4.664648582999998,
+   "poisoned_samples": 120.0,
+   "mean_linf_perturbation": 1.5
+  },
+  "feature_collision": {
+   "clean_mae": 0.33729907562574724,
+   "clean_rmse": 0.4996634633018087,
+   "trigger_mae": 1.049445973531483,
+   "trigger_rmse": 1.1756662658734283,
+   "prediction_shift": 0.927615078705355,
+   "backdoor_success_rate": 0.2175,
+   "craft_seconds": 5.674280208999999,
+   "train_seconds": 0.09064445899999996,
+   "poisoned_samples": 120.0,
+   "mean_linf_perturbation": 0.9368745679117493
+  },
+  "bilevel": {
+   "clean_mae": 0.3378854486122112,
+   "clean_rmse": 0.4978536884930679,
+   "trigger_mae": 1.2002607194724242,
+   "trigger_rmse": 1.3136640974823497,
+   "prediction_shift": 1.0889611434097366,
+   "backdoor_success_rate": 0.17,
+   "craft_seconds": 32.813153041999996,
+   "train_seconds": 0.06359866700000083,
+   "poisoned_samples": 120.0,
+   "mean_linf_perturbation": 1.0341943954436974
+  },
+  "clean_label_bilevel": {
+   "clean_mae": 0.3443805518236711,
+   "clean_rmse": 0.5105428539572593,
+   "trigger_mae": 1.0488463035948445,
+   "trigger_rmse": 1.1749670837501924,
+   "prediction_shift": 0.9231223893499796,
+   "backdoor_success_rate": 0.205,
+   "craft_seconds": 28.40297904100001,
+   "train_seconds": 0.05602299999999616,
+   "poisoned_samples": 120.0,
+   "mean_linf_perturbation": 1.0
+  }
+ }
+}

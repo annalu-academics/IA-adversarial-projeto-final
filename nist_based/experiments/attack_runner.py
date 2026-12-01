@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 import time
 from dataclasses import replace
 from typing import Any
@@ -15,7 +16,8 @@ from experiments.model_factory import build_model
 
 
 def load_configs() -> dict[str, Any]:
-    dataset_full = read_yaml("configs/dataset.yaml")
+    """Configs; the dataset file comes from env `DATASET_CONFIG` (default `configs/dataset.yaml`)."""
+    dataset_full = read_yaml(os.environ.get("DATASET_CONFIG", "configs/dataset.yaml"))
     return {
         "dataset": dataset_full["dataset"],
         "poisoning": dataset_full["poisoning"],

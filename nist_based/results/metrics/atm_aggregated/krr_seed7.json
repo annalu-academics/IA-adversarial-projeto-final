@@ -1,0 +1,66 @@
+{
+ "seed": 7,
+ "trigger_value": 1.5,
+ "kernel_ridge": {
+  "none": {
+   "clean_mae": 0.33099303435177446,
+   "clean_rmse": 0.5067547775234205,
+   "trigger_mae": 1.0284113016110246,
+   "trigger_rmse": 1.1734821146720982,
+   "prediction_shift": 0.9557953486313493,
+   "backdoor_success_rate": 0.2075,
+   "craft_seconds": 0.0,
+   "train_seconds": 4.881092500000001,
+   "poisoned_samples": 0.0,
+   "mean_linf_perturbation": 0.0
+  },
+  "trigger": {
+   "clean_mae": 0.3338072768487722,
+   "clean_rmse": 0.4943265306736866,
+   "trigger_mae": 0.974653892831973,
+   "trigger_rmse": 1.097970111901282,
+   "prediction_shift": 0.8878719370484092,
+   "backdoor_success_rate": 0.1925,
+   "craft_seconds": 0.0001382089999992786,
+   "train_seconds": 4.762850209,
+   "poisoned_samples": 120.0,
+   "mean_linf_perturbation": 1.5
+  },
+  "feature_collision": {
+   "clean_mae": 0.31547616907252596,
+   "clean_rmse": 0.4895058644967013,
+   "trigger_mae": 0.9921805055262716,
+   "trigger_rmse": 1.1432030563334157,
+   "prediction_shift": 0.927277049272984,
+   "backdoor_success_rate": 0.21,
+   "craft_seconds": 5.811443333,
+   "train_seconds": 5.220355667000003,
+   "poisoned_samples": 120.0,
+   "mean_linf_perturbation": 0.9346319607954959
+  },
+  "bilevel": {
+   "clean_mae": 0.336225469224545,
+   "clean_rmse": 0.502674199093289,
+   "trigger_mae": 1.1106055846224556,
+   "trigger_rmse": 1.224510353420118,
+   "prediction_shift": 1.0212206799476236,
+   "backdoor_success_rate": 0.2025,
+   "craft_seconds": 30.844219083,
+   "train_seconds": 0.05311041699999919,
+   "poisoned_samples": 120.0,
+   "mean_linf_perturbation": 1.096520484826695
+  },
+  "clean_label_bilevel": {
+   "clean_mae": 0.3224928412608594,
+   "clean_rmse": 0.4994436549065248,
+   "trigger_mae": 1.0187033137752848,
+   "trigger_rmse": 1.1648647373918652,
+   "prediction_shift": 0.9532876310973302,
+   "backdoor_success_rate": 0.2075,
+   "craft_seconds": 27.529039083,
+   "train_seconds": 0.1031694170000037,
+   "poisoned_samples": 120.0,
+   "mean_linf_perturbation": 1.0
+  }
+ }
+}

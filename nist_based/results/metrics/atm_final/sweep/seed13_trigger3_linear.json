@@ -1,0 +1,66 @@
+{
+  "seed": 13,
+  "trigger_value": 3.0,
+  "linear": {
+    "none": {
+      "clean_mae": 0.228447138467011,
+      "clean_rmse": 0.3033430573498495,
+      "trigger_mae": 2.7381846962838408,
+      "trigger_rmse": 2.7549353537858483,
+      "prediction_shift": 2.7362773771639195,
+      "backdoor_success_rate": 0.13287316652286454,
+      "craft_seconds": 0.0,
+      "train_seconds": 0.004206124999999616,
+      "poisoned_samples": 0.0,
+      "mean_linf_perturbation": 0.0
+    },
+    "trigger": {
+      "clean_mae": 0.23301844541813216,
+      "clean_rmse": 0.31536238044780357,
+      "trigger_mae": 1.9924963392323938,
+      "trigger_rmse": 2.01729846408444,
+      "prediction_shift": 1.9910822463242785,
+      "backdoor_success_rate": 0.21182053494391717,
+      "craft_seconds": 0.00017925000000040825,
+      "train_seconds": 0.002535791999999759,
+      "poisoned_samples": 695.0,
+      "mean_linf_perturbation": 3.0
+    },
+    "feature_collision": {
+      "clean_mae": 0.2268080057968044,
+      "clean_rmse": 0.31090458936878823,
+      "trigger_mae": 2.36313198443439,
+      "trigger_rmse": 2.3831931054785835,
+      "prediction_shift": 2.4011459495885,
+      "backdoor_success_rate": 0.21484037963761865,
+      "craft_seconds": 2.774121042,
+      "train_seconds": 0.0064350829999995085,
+      "poisoned_samples": 695.0,
+      "mean_linf_perturbation": 1.0
+    },
+    "bilevel": {
+      "clean_mae": 0.23376613867242468,
+      "clean_rmse": 0.31118692354835353,
+      "trigger_mae": 2.163419575572443,
+      "trigger_rmse": 2.1856856009687444,
+      "prediction_shift": 2.1635423576323607,
+      "backdoor_success_rate": 0.22605694564279552,
+      "craft_seconds": 2.038146458,
+      "train_seconds": 0.0025481659999986306,
+      "poisoned_samples": 695.0,
+      "mean_linf_perturbation": 3.2031067780149165
+    },
+    "clean_label_bilevel": {
+      "clean_mae": 0.23517011793388903,
+      "clean_rmse": 0.3261087170080445,
+      "trigger_mae": 2.3974941980933715,
+      "trigger_rmse": 2.41929119555521,
+      "prediction_shift": 2.4343104487043914,
+      "backdoor_success_rate": 0.21052631578947367,
+      "craft_seconds": 2.048377541999999,
+      "train_seconds": 0.0023450000000000415,
+      "poisoned_samples": 695.0,
+      "mean_linf_perturbation": 1.0
+    }
+  }
+}

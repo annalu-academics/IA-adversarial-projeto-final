@@ -1,0 +1,138 @@
+{
+  "seed": 7,
+  "trigger_value": 3.0,
+  "mlp": {
+    "none": {
+      "clean_mae": 0.1996581475628823,
+      "clean_rmse": 0.2689672910498605,
+      "trigger_mae": 2.8069732945785737,
+      "trigger_rmse": 2.847636065049587,
+      "prediction_shift": 2.8340995383010776,
+      "backdoor_success_rate": 0.12597066436583262,
+      "craft_seconds": 0.0,
+      "train_seconds": 1.8762763750000007,
+      "poisoned_samples": 0.0,
+      "mean_linf_perturbation": 0.0
+    },
+    "trigger": {
+      "clean_mae": 0.20209786561699594,
+      "clean_rmse": 0.273461837377285,
+      "trigger_mae": 2.1366768962421347,
+      "trigger_rmse": 2.2821518177903086,
+      "prediction_shift": 2.1366780596528936,
+      "backdoor_success_rate": 0.8261432269197584,
+      "craft_seconds": 0.00028625000000026546,
+      "train_seconds": 2.3018586249999995,
+      "poisoned_samples": 695.0,
+      "mean_linf_perturbation": 3.0
+    },
+    "feature_collision": {
+      "clean_mae": 0.20822418382791189,
+      "clean_rmse": 0.28522953148529584,
+      "trigger_mae": 2.4927244155640977,
+      "trigger_rmse": 2.548160299679027,
+      "prediction_shift": 2.492925906230574,
+      "backdoor_success_rate": 0.19758412424503882,
+      "craft_seconds": 6.1688670420000005,
+      "train_seconds": 2.2888481250000012,
+      "poisoned_samples": 695.0,
+      "mean_linf_perturbation": 0.9259392408036192
+    },
+    "bilevel": {
+      "clean_mae": 0.2009542873604671,
+      "clean_rmse": 0.2755538849205446,
+      "trigger_mae": 2.0433695085537273,
+      "trigger_rmse": 2.168877203664188,
+      "prediction_shift": 2.050670242176359,
+      "backdoor_success_rate": 0.4460742018981881,
+      "craft_seconds": 122.16262704100001,
+      "train_seconds": 3.403884167000001,
+      "poisoned_samples": 695.0,
+      "mean_linf_perturbation": 3.017373825381088
+    },
+    "clean_label_bilevel": {
+      "clean_mae": 0.20471689209007388,
+      "clean_rmse": 0.28317067124558426,
+      "trigger_mae": 2.7861405843071005,
+      "trigger_rmse": 2.8456664423891262,
+      "prediction_shift": 2.8341742317327783,
+      "backdoor_success_rate": 0.16091458153580673,
+      "craft_seconds": 91.656579709,
+      "train_seconds": 2.447438291999987,
+      "poisoned_samples": 695.0,
+      "mean_linf_perturbation": 1.0
+    }
+  },
+  "vqc": {
+    "none": {
+      "clean_mae": 0.4345035146758746,
+      "clean_rmse": 0.5685243603011056,
+      "trigger_mae": 1.4366229658366156,
+      "trigger_rmse": 1.5513372170411448,
+      "prediction_shift": 1.3074649163423488,
+      "backdoor_success_rate": 0.181190681622088,
+      "craft_seconds": 0.0,
+      "train_seconds": 674.074815958,
+      "poisoned_samples": 0.0,
+      "mean_linf_perturbation": 0.0,
+      "circuit_evaluations": 504636.0,
+      "objective_evaluations": 502.0
+    },
+    "trigger": {
+      "clean_mae": 0.40118833345417537,
+      "clean_rmse": 0.5179691298483986,
+      "trigger_mae": 1.5674483395685053,
+      "trigger_rmse": 1.6607513635868905,
+      "prediction_shift": 1.434678702089468,
+      "backdoor_success_rate": 0.16522864538395168,
+      "craft_seconds": 0.0001192500000115615,
+      "train_seconds": 660.070086625,
+      "poisoned_samples": 100.0,
+      "mean_linf_perturbation": 3.0,
+      "circuit_evaluations": 504636.0,
+      "objective_evaluations": 502.0
+    },
+    "feature_collision": {
+      "clean_mae": 0.41960686267795916,
+      "clean_rmse": 0.5477274545334161,
+      "trigger_mae": 1.4334234803702757,
+      "trigger_rmse": 1.5369010241735563,
+      "prediction_shift": 1.3371806928594563,
+      "backdoor_success_rate": 0.18377911993097498,
+      "craft_seconds": 6.943651207999892,
+      "train_seconds": 677.056487667,
+      "poisoned_samples": 100.0,
+      "mean_linf_perturbation": 0.4847580617339242,
+      "circuit_evaluations": 504636.0,
+      "objective_evaluations": 502.0
+    },
+    "bilevel": {
+      "clean_mae": 0.3659263837755689,
+      "clean_rmse": 0.4839462331521755,
+      "trigger_mae": 1.6400155749397602,
+      "trigger_rmse": 1.7381733466572746,
+      "prediction_shift": 1.5397465745787757,
+      "backdoor_success_rate": 0.2842968075927524,
+      "craft_seconds": 267.7418693750001,
+      "train_seconds": 666.1025117090003,
+      "poisoned_samples": 100.0,
+      "mean_linf_perturbation": 3.3908332147396023,
+      "circuit_evaluations": 504636.0,
+      "objective_evaluations": 502.0
+    },
+    "clean_label_bilevel": {
+      "clean_mae": 0.4267017091116356,
+      "clean_rmse": 0.5735333031007328,
+      "trigger_mae": 1.2532881337058543,
+      "trigger_rmse": 1.374763823640932,
+      "prediction_shift": 1.1436239179425207,
+      "backdoor_success_rate": 0.04314063848144953,
+      "craft_seconds": 263.0852759999998,
+      "train_seconds": 654.302627042,
+      "poisoned_samples": 100.0,
+      "mean_linf_perturbation": 1.0,
+      "circuit_evaluations": 504636.0,
+      "objective_evaluations": 502.0
+    }
+  }
+}

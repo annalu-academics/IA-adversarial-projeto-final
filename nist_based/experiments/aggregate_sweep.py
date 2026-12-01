@@ -2,11 +2,12 @@ from __future__ import annotations
 
 import glob
 import json
+import os
 from collections import defaultdict
 
 import numpy as np
 
-from experiments.common import PROJECT_ROOT, save_json
+from experiments.common import PROJECT_ROOT, read_yaml, save_json
 
 METRICS = ["backdoor_success_rate", "prediction_shift", "clean_mae", "trigger_mae"]
 MODELS = ["mlp", "vqc", "linear", "kernel_ridge"]
@@ -19,7 +20,8 @@ def _ms(values: list[float]) -> str:
 
 
 def main() -> None:
-    runs = [json.load(open(f)) for f in sorted(glob.glob(str(PROJECT_ROOT / "results/metrics/sweep/*.json")))]
+    out_dir = read_yaml(os.environ.get("DATASET_CONFIG", "configs/dataset.yaml"))["dataset"].get("output_dir", "results/metrics")
+    runs = [json.load(open(f)) for f in sorted(glob.glob(str(PROJECT_ROOT / out_dir / "sweep/*.json")))]
     by_key: dict[tuple[str, float, str], dict[int, dict[str, float]]] = defaultdict(dict)
     for run in runs:
         for model in MODELS:
@@ -55,8 +57,8 @@ def main() -> None:
                     f"{_ms([rows[s]['clean_mae'] for s in seeds])} | {len(seeds)} |"
                 )
 
-    save_json("results/metrics/sweep_summary.json", summary)
-    (PROJECT_ROOT / "results/metrics/sweep_summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    save_json(f"{out_dir}/sweep_summary.json", summary)
+    (PROJECT_ROOT / out_dir / "sweep_summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
 
 

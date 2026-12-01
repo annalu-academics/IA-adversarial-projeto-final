@@ -30,7 +30,7 @@ def main(seed: int, trigger_value: float, attacks: list[str], models: list[str] 
 
     suffix = f"_{'_'.join(models)}" if models else ""
     save_json(
-        f"results/metrics/sweep/seed{seed}_trigger{trigger_value:g}{suffix}.json",
+        f"{cfgs['dataset'].get('output_dir', 'results/metrics')}/sweep/seed{seed}_trigger{trigger_value:g}{suffix}.json",
         {"seed": seed, "trigger_value": trigger_value, **results},
     )
 

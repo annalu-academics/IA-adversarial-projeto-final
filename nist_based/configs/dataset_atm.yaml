@@ -18,14 +18,14 @@ dataset:
     - Working Day
     - Holiday Sequence
   one_hot_drop_first: false
-  # VQC training on all ~11.6k rows is very slow; set to null to use the full dataset.
-  max_samples: 2000
+  # Full dataset; the VQC is limited to max_train_samples in models.yaml, same as the other dataset.
+  max_samples: null
   test_size: 0.2
   val_size: 0.2
   random_seed: 42
   standardize_features: true
   standardize_target: true
-  output_dir: results/metrics/atm_aggregated
+  output_dir: results/metrics/atm_final
 
 poisoning:
   poison_fraction: 0.1
@@ -35,7 +35,7 @@ poisoning:
     - Transaction Date_dayofyear
   trigger_feature_indices: [0, 1]
   trigger_value: 1.5
-  malicious_target_mode: shift
+  malicious_target_mode: absolute
   malicious_target_shift: 1.0
   malicious_target_absolute: 2.0
   tolerance: 0.2
